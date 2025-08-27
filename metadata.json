@@ -1,0 +1,5 @@
+{
+  "name": "Pádel Matchmaker",
+  "description": "A cheerful and direct assistant to organize padel matches. It helps you gather details like date, time, location, and number of players to generate an 'Add to Google Calendar' link instantly.",
+  "requestFramePermissions": []
+}
